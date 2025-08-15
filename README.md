@@ -1,4 +1,5 @@
 # MCP-Human: Human Assistance for AI Assistants
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/olalonde/mcp-human)](https://archestra.ai/mcp-catalog/olalonde__mcp-human)
 
 A Model Context Protocol (MCP) server that enables AI assistants to get human input when needed. This tool creates tasks on Amazon Mechanical Turk that let real humans answer questions from AI systems. While primarily a proof-of-concept, it demonstrates how to build human-in-the-loop AI systems using the MCP standard. See [limitations](#limitations) for current constraints.
 
